@@ -10,7 +10,7 @@ A small, self-contained theme switcher with three modes: **Light**, **Dark**, an
 
 ### How it works
 
-1. **Theme variables:** All colors and radii are CSS variables defined on `:root` (light) and `:root[data-theme="dark"]` (dark), matching `root.css`.
+1. **Theme variables:** All colors and radii are CSS variables defined on `:root` (light) and `:root[data-theme="dark"]` (dark).
 2. **Switching:** Selecting a radio button sets the `data-theme` attribute on `<html>` to `light` or `dark`. The variables change instantly, and every element using them updates with a smooth transition.
 3. **System mode:** Reads `prefers-color-scheme` through `matchMedia`. While "System" is selected, the page follows the device theme and updates live if the device theme changes.
 4. **Persistence:** The chosen option (`light`, `dark` or `system`) is saved in `localStorage` under `theme-preference` and restored on the next visit. Default is `system`.
@@ -52,7 +52,7 @@ Open `theme-switcher.html` in any modern browser. No build step or server is nee
 
 ### نحوه‌ی کار
 
-۱. **متغیرهای تم:** همه‌ی رنگ‌ها و شعاع‌ها به‌صورت متغیر CSS روی `:root` (روشن) و `:root[data-theme="dark"]` (تیره) تعریف شده‌اند و با `root.css` یکی هستند.
+۱. **متغیرهای تم:** همه‌ی رنگ‌ها و شعاع‌ها به‌صورت متغیر CSS روی `:root` (روشن) و `:root[data-theme="dark"]` (تیره) تعریف شده‌اند.
 
 ۲. **تغییر تم:** با انتخاب هر گزینه، مقدار `data-theme` روی تگ `<html>` برابر `light` یا `dark` می‌شود. متغیرها فوراً عوض می‌شوند و همه‌ی المان‌ها با یک ترنزیشن نرم به‌روز می‌شوند.
 
